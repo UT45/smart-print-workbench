@@ -1,0 +1,27 @@
+# Python
+.venv/
+tools/printability/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local config / secrets
+.env
+.env.*
+!.env.example
+profiles/printer/local.toml
+
+# Generated fabrication artifacts
+build/**
+!build/.gitkeep
+*.gcode
+
+# CAD/editor temp files
+*.FCBak
+*.autosave
+.DS_Store
+
+# Logs and captures
+*.log
+captures/

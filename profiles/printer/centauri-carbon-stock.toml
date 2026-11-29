@@ -1,0 +1,20 @@
+name = "Centauri Carbon"
+brand = "ELEGOO"
+protocol = "SDCP V3.0.0"
+firmware_baseline = "V1.1.29"
+transport = "lan"
+
+[capabilities]
+file_transfer = true
+print_control = true
+video_stream = true
+
+[safety]
+raw_gcode = false
+firmware_operations = false
+manual_motion = false
+manual_heater_override = false
+start_requires_approval = true
+
+[notes]
+text = "Build-volume and process limits must come from validated OrcaSlicer/printer profiles, not inferred SDCP fields."

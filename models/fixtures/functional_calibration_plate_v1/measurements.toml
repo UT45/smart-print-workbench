@@ -1,0 +1,22 @@
+[meta]
+model = "functional_calibration_plate_v1"
+printer = "Elegoo Centauri Carbon"
+material = "TBD"
+process_profile = "TBD"
+
+[results]
+section_a_best_hole_mm = 0.0
+section_b_best_hole_mm = 0.0
+section_c_best_hole_mm = 0.0
+section_d_best_fit_mm = 0.0
+section_e_best_nut_trap_af_mm = 0.0
+section_f_best_slot_mm = 0.0
+
+[external_measurements]
+post_5_actual_mm = 0.0
+post_8_actual_mm = 0.0
+post_10_actual_mm = 0.0
+wall_0_8_actual_mm = 0.0
+wall_1_2_actual_mm = 0.0
+wall_1_6_actual_mm = 0.0
+wall_2_0_actual_mm = 0.0

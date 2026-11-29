@@ -1,0 +1,5 @@
+# Copy to local.toml; local.toml is gitignored.
+# Documentation-only address (RFC 5737). Replace with your authorized device IP.
+host = "192.0.2.10"
+mainboard_id = "REPLACE_WITH_DISCOVERED_MAINBOARD_ID"
+control_enabled = false

@@ -1,0 +1,15 @@
+name = "replace-me"
+purpose = "Describe the functional part"
+material = "PETG"
+
+[interfaces]
+critical_dimensions_mm = []
+fasteners = []
+
+[loads]
+description = "Unknown / to be measured"
+
+[constraints]
+max_temperature_c = 50
+failure_consequence = "low"
+notes = "Measure mating geometry before modeling."
